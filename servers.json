@@ -1,0 +1,19 @@
+[
+    {
+        "name": "Service Name",
+        "url": "http://localhost:3001/api/healthcheck",
+        "interval": 10,
+        "lostInterval": 1,
+        "failThreshold": 3,
+        "strategy": "http",
+        "webhook": "https://discord.com/api/webhooks/13526485/QWERTY"
+    },
+    {
+        "name": "Google",
+        "url": "google.com",
+        "interval": 3,
+        "lostInterval": 1,
+        "failThreshold": 3,
+        "strategy": "ping"
+    }
+]
